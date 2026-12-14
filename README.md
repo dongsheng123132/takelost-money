@@ -2,7 +2,7 @@
 
 作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen) · [hequbing.com](https://www.hequbing.com)
 
-本项目的官网卡片：[TakeLost.money · 钱包自救手册](https://www.hequbing.com/#p-takelost-money)
+本项目在官网的专页：[TakeLost.money · 钱包自救手册](https://www.hequbing.com/projects/takelost-money)
 
 Non-custodial, owner-led wallet safety and protocol sunset research.
 
@@ -30,4 +30,3 @@ Non-custodial, owner-led wallet safety and protocol sunset research.
 - [Reclaim 钱包自救](https://github.com/dongsheng123132/reclaim-wallet-rescue): 全本地的助记词碎片扫描、乱序恢复与多链盘点。
 - [chain-audit-cli](https://github.com/dongsheng123132/chain-audit-cli): 零签名只读多链对账 CLI，报告带原始响应哈希。
 
-全部项目见[官网项目索引](https://www.hequbing.com/#p-takelost-money)。
