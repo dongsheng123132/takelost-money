@@ -1,6 +1,6 @@
 # TakeLost.money · 钱包自救手册
 
-作者 / Author：He Fangsheng (賀方升 / 賀去病; also known as Dosen) · [hequbing.com](https://www.hequbing.com)
+作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen) · [hequbing.com](https://www.hequbing.com)
 
 本项目的官网卡片：[TakeLost.money · 钱包自救手册](https://www.hequbing.com/#p-takelost-money)
 
